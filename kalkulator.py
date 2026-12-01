@@ -1,6 +1,8 @@
 # kalkulator.py - Kalkulator interaktif berbasis menu
 # Penulis: Fahmi Muhammad Akmal (NIM 105841105624)
 
+riwayat = []
+
 
 def tambah(a, b):
     return a + b
@@ -40,6 +42,7 @@ def tampilkan_menu():
     print("2. Kurang")
     print("3. Kali")
     print("4. Bagi")
+    print("5. Lihat riwayat")
     print("0. Keluar")
 
 
@@ -57,7 +60,17 @@ def hitung(pilihan):
     a = baca_angka("Angka pertama: ")
     b = baca_angka("Angka kedua: ")
     hasil = fungsi(a, b)
-    print(f"Hasil: {rapikan(a)} {simbol} {rapikan(b)} = {rapikan(hasil)}")
+    catatan = f"{rapikan(a)} {simbol} {rapikan(b)} = {rapikan(hasil)}"
+    riwayat.append(catatan)
+    print(f"Hasil: {catatan}")
+
+
+def tampilkan_riwayat():
+    if not riwayat:
+        print("Belum ada perhitungan.")
+        return
+    for nomor, catatan in enumerate(riwayat, start=1):
+        print(f"{nomor}. {catatan}")
 
 
 def main():
@@ -73,6 +86,8 @@ def main():
             break
         if pilihan in OPERASI:
             hitung(pilihan)
+        elif pilihan == "5":
+            tampilkan_riwayat()
         else:
             print("Pilihan tidak dikenal, coba lagi.")
 
