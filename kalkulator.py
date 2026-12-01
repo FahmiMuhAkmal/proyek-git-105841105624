@@ -10,9 +10,14 @@ def kurang(a, b):
     return a - b
 
 
+def kali(a, b):
+    return a * b
+
+
 OPERASI = {
     "1": ("+", tambah),
     "2": ("-", kurang),
+    "3": ("x", kali),
 }
 
 
@@ -26,6 +31,7 @@ def tampilkan_menu():
     print("=== Kalkulator Interaktif ===")
     print("1. Tambah")
     print("2. Kurang")
+    print("3. Kali")
     print("0. Keluar")
 
 
