@@ -1,0 +1,8 @@
+# Berkas hasil kompilasi Python
+__pycache__/
+*.pyc
+
+# Log dan berkas rahasia
+*.log
+*.env
+.env
