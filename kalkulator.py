@@ -66,6 +66,9 @@ def hitung(pilihan):
 
 
 def tampilkan_riwayat():
+    if not riwayat:
+        print("Belum ada perhitungan.")
+        return
     for nomor, catatan in enumerate(riwayat, start=1):
         print(f"{nomor}. {catatan}")
 
