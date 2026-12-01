@@ -42,6 +42,7 @@ def tampilkan_menu():
     print("2. Kurang")
     print("3. Kali")
     print("4. Bagi")
+    print("5. Lihat riwayat")
     print("0. Keluar")
 
 
@@ -64,6 +65,11 @@ def hitung(pilihan):
     print(f"Hasil: {catatan}")
 
 
+def tampilkan_riwayat():
+    for nomor, catatan in enumerate(riwayat, start=1):
+        print(f"{nomor}. {catatan}")
+
+
 def main():
     while True:
         tampilkan_menu()
@@ -77,6 +83,8 @@ def main():
             break
         if pilihan in OPERASI:
             hitung(pilihan)
+        elif pilihan == "5":
+            tampilkan_riwayat()
         else:
             print("Pilihan tidak dikenal, coba lagi.")
 
