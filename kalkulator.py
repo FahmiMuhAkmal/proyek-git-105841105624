@@ -38,7 +38,7 @@ def rapikan(x):
 
 
 def tampilkan_menu():
-    print(f"=== Kalkulator Interaktif v{VERSI} ===")
+    print(f"=== Kalkulator Interaktif Python v{VERSI} ===")
     print("1. Tambah")
     print("2. Kurang")
     print("3. Kali")
