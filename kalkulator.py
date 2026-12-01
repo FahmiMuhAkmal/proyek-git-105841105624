@@ -1,6 +1,7 @@
 # kalkulator.py - Kalkulator interaktif berbasis menu
 # Penulis: Fahmi Muhammad Akmal (NIM 105841105624)
 
+VERSI = "1.0.0"
 riwayat = []
 
 
@@ -37,7 +38,7 @@ def rapikan(x):
 
 
 def tampilkan_menu():
-    print("=== Kalkulator Interaktif ===")
+    print(f"=== Kalkulator Interaktif v{VERSI} ===")
     print("1. Tambah")
     print("2. Kurang")
     print("3. Kali")
