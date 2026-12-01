@@ -47,7 +47,7 @@ def baca_angka(pesan):
     while True:
         teks = input(pesan).strip()
         try:
-            return float(teks)
+            return float(teks.replace(",", "."))
         except ValueError:
             print("Input harus berupa angka, coba lagi.")
 
