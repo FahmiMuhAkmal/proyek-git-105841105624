@@ -14,10 +14,15 @@ def kali(a, b):
     return a * b
 
 
+def bagi(a, b):
+    return round(a / b, 2)
+
+
 OPERASI = {
     "1": ("+", tambah),
     "2": ("-", kurang),
     "3": ("x", kali),
+    "4": (":", bagi),
 }
 
 
@@ -32,6 +37,7 @@ def tampilkan_menu():
     print("1. Tambah")
     print("2. Kurang")
     print("3. Kali")
+    print("4. Bagi")
     print("0. Keluar")
 
 
