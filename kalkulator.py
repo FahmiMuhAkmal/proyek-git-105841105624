@@ -43,10 +43,19 @@ def tampilkan_menu():
     print("0. Keluar")
 
 
+def baca_angka(pesan):
+    while True:
+        teks = input(pesan).strip()
+        try:
+            return float(teks.replace(",", "."))
+        except ValueError:
+            print("Input harus berupa angka, coba lagi.")
+
+
 def hitung(pilihan):
     simbol, fungsi = OPERASI[pilihan]
-    a = float(input("Angka pertama: "))
-    b = float(input("Angka kedua: "))
+    a = baca_angka("Angka pertama: ")
+    b = baca_angka("Angka kedua: ")
     hasil = fungsi(a, b)
     print(f"Hasil: {rapikan(a)} {simbol} {rapikan(b)} = {rapikan(hasil)}")
 
