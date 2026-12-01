@@ -30,6 +30,21 @@ python3 kalkulator.py
 
 Setelah memilih menu 1-4, masukkan angka pertama lalu angka kedua.
 
+## Contoh Pengujian Cepat
+
+Input dikirim lewat pipe: menu 1 (2 dan 3), menu 4 (8 dan 0), lalu 0 untuk keluar.
+
+```
+printf '1\n2\n3\n4\n8\n0\n0\n' | python3 kalkulator.py | grep Hasil
+```
+
+Keluaran (teks prompt ikut tampil di baris yang sama karena input tidak diketik manual):
+
+```
+Pilih menu: Angka pertama: Angka kedua: Hasil: 2 + 3 = 5
+Pilih menu: Angka pertama: Angka kedua: Hasil: 8 : 0 = Error: pembagian dengan nol
+```
+
 ## Penulis
 
 Fahmi Muhammad Akmal (NIM 105841105624)
