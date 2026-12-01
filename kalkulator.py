@@ -6,8 +6,13 @@ def tambah(a, b):
     return a + b
 
 
+def kurang(a, b):
+    return a - b
+
+
 OPERASI = {
     "1": ("+", tambah),
+    "2": ("-", kurang),
 }
 
 
@@ -20,6 +25,7 @@ def rapikan(x):
 def tampilkan_menu():
     print("=== Kalkulator Interaktif ===")
     print("1. Tambah")
+    print("2. Kurang")
     print("0. Keluar")
 
 
