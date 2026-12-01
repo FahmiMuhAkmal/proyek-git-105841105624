@@ -10,7 +10,11 @@ def tampilkan_menu():
 def main():
     while True:
         tampilkan_menu()
-        pilihan = input("Pilih menu: ").strip()
+        try:
+            pilihan = input("Pilih menu: ").strip()
+        except EOFError:
+            print()
+            break
         if pilihan == "0":
             print("Terima kasih telah memakai kalkulator.")
             break
